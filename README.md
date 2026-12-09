@@ -57,7 +57,7 @@ In order to test items that use *SBLayer*, you need to start Local Hosting after
 
 ### Destructive edits
 
-If you have followed this guide until now, you have done a **non-destructive** prefab insertion into the scene. This means that you are able to update the prefab to a new release without needing to modify anything after the update.
+If you have followed this guide until now, you have done a **non-destructive** prefab insertion into the scene. This means that you are able to update the prefab to a new version of that prefab without needing to modify anything after it updates.
 
 However, that method leaves the prefab ugly in the scene as it is pink with a broken shader.
 
