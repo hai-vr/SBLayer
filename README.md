@@ -1,12 +1,12 @@
 # SBLayer
 
-*SBLayer* is an experimental editor-only package that can be used in *Basis Framework* projects that allows executing Soba and UdonSharp scripts inside the Basis Framework, without any modification to the Basis Framework, meaning the worlds or props can run on the Steam version of *Basis Labs* too.
+*SBLayer* is an experimental editor-only package that can be used in [*Basis Framework*](http://basisvr.org/) projects that allows executing Soba and *UdonSharp* scripts (including *UdonSharp 1.2*) inside the *Basis Framework*, without any modification to the *Basis Framework*, meaning the worlds or props can run on the Steam version of *Basis Labs* too.
 
 ## How does it work?
 
 *SBLayer* does not know anything about *Udon assembly* nor whatever *Soba* produces, and it does not need to. Instead, during builds, it looks at the CIL bytecode produced by the regular (non-UdonSharp non-Soba) compilation process that Unity normally does, and then edits that CIL bytecode to target Basis functions and components instead.
 
-This results in Cilbox-compatible CIL bytecode that is then passed to the Cilbox component, which then runs in the Cilbox VM which is shipped in the Basis Framework by default.
+This results in Cilbox-compatible CIL bytecode that is then passed to the Cilbox component, which then runs in the Cilbox VM which is shipped in the *Basis Framework* by default.
 
 Materials are also converted from BIRP to URP as part of that build process.
 
@@ -24,4 +24,4 @@ The following props are currently being used for testing:
     - At this time of writing, the *Basis Framework* provides no built-in way to know which hand is grabbing which item.
     - Cards cannot be dropped.
 - [**UShogi** by jiray-yay](https://github.com/jiray-yay/UShogi) (GPL-3.0)
-  - Shader fails to convert due to SPS-I issue (draws on only one eye).
+  - Current issues: Shader fails to convert due to SPS-I issue (draws on only one eye).
