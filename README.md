@@ -79,3 +79,11 @@ When you insert a prefab in the scene, the GameObject layers still use the ones 
 Click the **Convert layers** to permanently replace the layers with Basis layers.
 
 Doing this will prevent *SBLayer* from converting the layers next time on that prefab.
+
+#### Edit Animation Clips
+
+If your prefab uses Animators, they may target components or animate material properties that will not exist in the converted version.
+
+Click the **Convert animator clips** to permanently retarget Basis components and URP material properties.
+
+Doing this will prevent *SBLayer* from converting the animations next time on that prefab.
