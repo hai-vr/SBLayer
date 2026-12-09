@@ -27,3 +27,9 @@ The following props are currently being used for testing:
     - Cards cannot be dropped.
 - [**UShogi** by jiray-yay](https://github.com/jiray-yay/UShogi) (GPL-3.0)
   - Current issues: Shader fails to convert due to SPS-I issue (draws on only one eye).
+
+## Important note about licensing
+
+Many UdonSharp items created by the community explicitly state in its license terms that the item cannot be used outside of the platform it was originally designed for. Before importing a prop to Basis, please make sure you check the licensing terms of the items themselves.
+
+For example, many implementations of Riichi mahjong tables happen to contain such a restriction.
