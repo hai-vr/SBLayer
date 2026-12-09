@@ -33,3 +33,20 @@ The following props are currently being used for testing:
 Many UdonSharp items created by the community explicitly state in its license terms that the item cannot be used outside of the platform it was originally designed for. Before importing a prop to Basis, please make sure you check the licensing terms of the items themselves.
 
 For example, many implementations of Riichi mahjong tables happen to contain such a restriction.
+
+## Usage
+
+### Adding the item to the scene
+
+- Add your non-Basis prefab to your scene.
+- Your non-Basis prefab will appear purple due to missing shaders. At this stage, **this is normal**, do not attempt to fix this yourself for the time being.
+- If you haven't done it already, add a floor to your scene at Y=0, so that you don't fall off the world when you spawn.
+- Enter Play Mode, see instructions below.
+
+### Entering Play Mode
+
+**Items that use *SBLayer* cannot execute in singleplayer mode**.
+
+By default, when you start Basis, you spawn in singleplayer mode, until you join a server, which causes network to initialize, at which point you are in multiplayer mode.
+
+In order to test items that use *SBLayer*, you need to start Local Hosting after you spawn; because of this *SBLayer* provides a way for you to automatically ender Local Hosting when you enter *Play mode*.
