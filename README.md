@@ -49,9 +49,9 @@ If you use this system on a non-Basis prefab that is released under a GPL licens
 
 ### Entering Play Mode
 
-**Items that use *SBLayer* cannot execute in singleplayer mode**.
+By default, when you start Basis, you spawn in singleplayer mode. Network initializes when you join a server, after which point you are in multiplayer mode.
 
-By default, when you start Basis, you spawn in singleplayer mode, until you join a server, which causes network to initialize, at which point you are in multiplayer mode.
+Items that use *SBLayer* **cannot execute in singleplayer mode**.
 
 In order to test items that use *SBLayer*, you need to start Local Hosting after you spawn; because of this *SBLayer* provides a way for you to automatically enter Local Hosting when you enter *Play mode*.
 
