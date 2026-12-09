@@ -64,9 +64,11 @@ However, that method leaves the prefab ugly in the scene as it is pink with a br
 You can destructively edit the prefab in the following way:
 - Add a **SBLayer** component to the root of the prefab.
 
+Except for "Edit materials", it is not recommended to do the other actions.
+
 #### Edit materials
 
-Materials in the scene are pink because the BIRP shaders do not work in URP.
+Materials in the scene are pink because the BIRP shaders do not work in URP. By default, they are replaced when entering Play Mode or when building.
 
 Click the **Convert materials** to permanently replace the existing materials with URP versions of them.
 
@@ -74,16 +76,16 @@ Doing this will prevent *SBLayer* from converting the materials next time on tha
 
 #### Edit GameObject layers
 
-When you insert a prefab in the scene, the GameObject layers still use the ones from the source application, which are not Basis layers.
+When you insert a prefab in the scene, the GameObject layers still use the ones from the source application, which are not Basis layers. By default, they are swapped when entering Play Mode or when building.
 
-Click the **Convert layers** to permanently replace the layers with Basis layers.
+It is recommended to keep them that way. However, if you really want to, click the **Convert layers** to permanently replace the layers with Basis layers.
 
 Doing this will prevent *SBLayer* from converting the layers next time on that prefab.
 
 #### Edit Animation Clips
 
-If your prefab uses Animators, they may target components or animate material properties that will not exist in the converted version.
+If your prefab uses Animators, they may target components or animate material properties that will not exist in the converted version. By default, they are replaced when entering Play Mode or when building.
 
-Click the **Convert animator clips** to permanently retarget Basis components and URP material properties.
+It is recommended to keep them that way. However, if you really want to, click the **Convert animator clips** to permanently retarget Basis components and URP material properties.
 
 Doing this will prevent *SBLayer* from converting the animations next time on that prefab.
