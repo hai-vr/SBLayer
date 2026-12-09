@@ -39,7 +39,7 @@ For example, many implementations of Riichi mahjong tables happen to contain suc
 ### Adding the item to the scene
 
 - Add your non-Basis prefab to your scene.
-- Your non-Basis prefab will appear purple due to missing shaders. At this stage, **this is normal**, do not attempt to fix this yourself for the time being.
+- Your non-Basis prefab will appear pink due to missing shaders. At this stage, **this is normal**, do not attempt to fix this yourself for the time being.
 - If you haven't done it already, add a floor to your scene at Y=0, so that you don't fall off the world when you spawn.
 - Enter Play Mode, see instructions below.
 
