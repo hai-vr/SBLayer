@@ -55,3 +55,27 @@ By default, when you start Basis, you spawn in singleplayer mode, until you join
 
 In order to test items that use *SBLayer*, you need to start Local Hosting after you spawn; because of this *SBLayer* provides a way for you to automatically enter Local Hosting when you enter *Play mode*.
 
+### Destructive edits
+
+If you have followed this guide until now, you have done a **non-destructive** prefab insertion into the scene. This means that you are able to update the prefab to a new release without needing to modify anything after the update.
+
+However, that method leaves the prefab ugly in the scene as it is pink with a broken shader.
+
+You can destructively edit the prefab in the following way:
+- Add a **SBLayer** component to the root of the prefab.
+
+#### Edit materials
+
+Materials in the scene are pink because the BIRP shaders do not work in URP.
+
+Click the **Convert materials** to permanently replace the existing materials with URP versions of them.
+
+Doing this will prevent *SBLayer* from converting the materials next time on that prefab.
+
+#### Edit GameObject layers
+
+When you insert a prefab in the scene, the GameObject layers still use the ones from the source application, which are not Basis layers.
+
+Click the **Convert layers** to permanently replace the layers with Basis layers.
+
+Doing this will prevent *SBLayer* from converting the layers next time on that prefab.
