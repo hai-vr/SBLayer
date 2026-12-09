@@ -15,7 +15,9 @@ Materials are also converted from BIRP to URP as part of that build process.
 The following props are currently being used for testing:
 
 - [**Another Goban** by bdunderscore](https://bdunderscore.booth.pm/items/8935685) (MIT)
-  - Current issues: Raycast UI interaction is conflicting with the interaction with the tablet itself.
+  - Current issues:
+    - Raycast UI interaction is conflicting with the interaction with the tablet itself.
+    - Due to a possible oversight in Cilbox itself, *OnTriggerStay* is executed millions of times during the first frame, despite *Another Goban* not declaring any *OnTriggerStay* method.
 - [**EmyChess** by emymin](https://github.com/emymin/EmyChess) (GPL-3.0)
   - Current issues: The function of desktop mode looks suspicious, but has not been verified for parity with VRC.
 - [**BigDeckIsBackInTown** by MMMaellon](https://github.com/MMMaellon/BigDeckIsBackInTown) (MIT)
