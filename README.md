@@ -49,4 +49,4 @@ For example, many implementations of Riichi mahjong tables happen to contain suc
 
 By default, when you start Basis, you spawn in singleplayer mode, until you join a server, which causes network to initialize, at which point you are in multiplayer mode.
 
-In order to test items that use *SBLayer*, you need to start Local Hosting after you spawn; because of this *SBLayer* provides a way for you to automatically ender Local Hosting when you enter *Play mode*.
+In order to test items that use *SBLayer*, you need to start Local Hosting after you spawn; because of this *SBLayer* provides a way for you to automatically enter Local Hosting when you enter *Play mode*.
