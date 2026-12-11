@@ -10,6 +10,8 @@ This results in Cilbox-compatible CIL bytecode that is then passed to the Cilbox
 
 Materials are also converted from BIRP to URP as part of that build process.
 
+Application-specific components are converted to Basis at build time; *SBLayer* does not require any modification to the Basis client to function, as those application-specific components do not exist in the built BEE file nor at runtime.
+
 ## Current props being tested
 
 The following props are currently being used for testing:
