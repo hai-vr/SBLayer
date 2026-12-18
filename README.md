@@ -31,6 +31,7 @@ The following props are currently being used for testing:
   - Current issues: Shader fails to convert due to SPS-I issue (draws on only one eye).
 - [**Luminous Oasis** by LuRa/QuickBrown Design Studio)](https://lura.booth.pm/items/8148275) (Proprietary)
   - Current issues:
+    - Host can get stuck at spawn if the VIP card was left inside the restricted room after leaving.
     - UI interaction panel sliders are not cleanly interactable.
     - Transparent mirror behavior does not match the original.
     - Underwater swimming crashes due to AudioFilter called being marked as "contraband" by Cilbox.
