@@ -29,6 +29,11 @@ The following props are currently being used for testing:
     - Cards cannot be dropped.
 - [**UShogi** by jiray-yay](https://github.com/jiray-yay/UShogi) (GPL-3.0)
   - Current issues: Shader fails to convert due to SPS-I issue (draws on only one eye).
+- [**Luminous Oasis** by LuRa/QuickBrown Design Studio)](https://lura.booth.pm/items/8148275) (Proprietary)
+  - Current issues:
+    - UI interation panel sliders are not cleanly interactable.
+    - Transparent mirror behavior does not match the original.
+    - Underwater swimming crashes due to AudioFilter called being marked as "contraband" by Cilbox.
 
 ## Important note about licensing
 
