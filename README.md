@@ -35,7 +35,7 @@ The following props are currently being used for testing:
     - UI interaction panel sliders are not cleanly interactable.
     - Transparent mirror behavior does not match the original.
     - Underwater swimming crashes due to AudioFilter called being marked as "contraband" by Cilbox.
-  **VRWare** by Haï~ (Proprietary)
+- **VRWare** by Haï~ (Proprietary)
   - Current issues:
     - "Climb" minigame is not functional.
 
